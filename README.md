@@ -303,7 +303,7 @@ app/utils/data_utils.py   ←→  data/raw/housing.csv
 
 ---
 
-## 📝 Scoring Criteria (Infosys Evaluation)
+<!-- ## 📝 Scoring Criteria (Infosys Evaluation)
 
 | Criterion                | Points | How We Address It                                                |
 | ------------------------ | ------ | ---------------------------------------------------------------- |
@@ -316,8 +316,8 @@ app/utils/data_utils.py   ←→  data/raw/housing.csv
 | Communication            | 10     | PPT presentation with charts and diagrams                        |
 | Business Impact          | 10     | 2024 price adjustment, affordability calculator, market analysis |
 
----
-
+--- 
+-->
 ## 👨‍💻 Author
 
 **Mohnish Devaraj**  
